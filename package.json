@@ -1,0 +1,19 @@
+{
+  "name": "hyderabad-restaurant-scout",
+  "version": "1.0.0",
+  "description": "AI agent that searches for newly opened restaurants in Hyderabad daily and emails the report",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js --now"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.13"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
